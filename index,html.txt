@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Reayad Collection | Clothing Brand</title>
+
+<meta name="description" content="Reayad Collection - Premium T Shirt, Hoodie, Panjabi and Fashion Clothing Brand.">
+<meta name="keywords" content="Reayad Collection, clothing brand, t shirt, hoodie, panjabi">
+<meta name="author" content="Reayad Collection">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f4f4f4;
+}
+
+header{
+background:black;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+header h1{
+margin:0;
+font-size:32px;
+}
+
+.nav{
+background:#222;
+text-align:center;
+padding:10px;
+}
+
+.nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+.banner{
+background:#111;
+color:white;
+text-align:center;
+padding:80px 20px;
+font-size:30px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:30px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card h3{
+margin:10px;
+}
+
+.price{
+margin:10px;
+color:green;
+font-weight:bold;
+}
+
+.btn{
+display:block;
+text-align:center;
+background:#25D366;
+color:white;
+padding:10px;
+margin:10px;
+text-decoration:none;
+border-radius:5px;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Reayad Collection</h1>
+<p>Premium Clothing Brand</p>
+</header>
+
+<div class="nav">
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">Contact</a>
+</div>
+
+<div class="banner">
+Welcome to Reayad Collection
+</div>
+
+<div class="products">
+
+<div class="card">
+<img src="shirt1.jpg">
+<h3>Premium T-Shirt</h3>
+<p class="price">450 Tk</p>
+<a class="btn" href="https://wa.me/8801301859322">Order Now</a>
+</div>
+
+<div class="card">
+<img src="shirt2.jpg">
+<h3>Stylish Hoodie</h3>
+<p class="price">850 Tk</p>
+<a class="btn" href="https://wa.me/8801301859322">Order Now</a>
+</div>
+
+<div class="card">
+<img src="shirt3.jpg">
+<h3>Classic Panjabi</h3>
+<p class="price">1200 Tk</p>
+<a class="btn" href="https://wa.me/8801301859322">Order Now</a>
+</div>
+
+</div>
+
+<footer>
+© 2026 Reayad Collection | All Rights Reserved
+</footer>
+
+</body>
+</html>
